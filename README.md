@@ -2,9 +2,9 @@
 
 [<img src="https://rawgit.com/ooade/awesome-preact/master/preact-logo.svg" align="right" width="100">](https://preactjs.com)
 
-> A curated list of amazingly awesome things regarding [Preact](https://github.com/developit/preact) ⭐ 39,031 | 🐛 45 | 🌐 JavaScript | 📅 2026-11-28 ecosystem :star2:
+> A curated list of amazingly awesome things regarding [Preact](https://github.com/developit/preact) ⭐ 39,032 | 🐛 47 | 🌐 JavaScript | 📅 2026-11-29 ecosystem :star2:
 
-[Preact](https://github.com/developit/preact) ⭐ 39,031 | 🐛 45 | 🌐 JavaScript | 📅 2026-11-28 is a fast 3kb React alternative with the same ES6 API. Components & Virtual DOM.
+[Preact](https://github.com/developit/preact) ⭐ 39,032 | 🐛 47 | 🌐 JavaScript | 📅 2026-11-29 is a fast 3kb React alternative with the same ES6 API. Components & Virtual DOM.
 
 ## Contents
 
@@ -25,13 +25,13 @@
 
 * [Slack](https://chat.preactjs.com/) (Discussion Forum)
 * [Stack Overflow](https://stackoverflow.com/questions/tagged/preact)
-* [Github](https://github.com/developit/preact) ⭐ 39,031 | 🐛 45 | 🌐 JavaScript | 📅 2026-11-28
+* [Github](https://github.com/developit/preact) ⭐ 39,032 | 🐛 47 | 🌐 JavaScript | 📅 2026-11-29
 * [Twitter](https://twitter.com/preactjs)
 
 ### Toolkits
 
-* [Storybook Preact](https://github.com/storybooks/storybook/tree/next/app/preact) ⭐ 91,756 | 🐛 1,869 | 🌐 TypeScript | 📅 2026-11-28 - Storybook for Preact is a UI development environment for your Preact components.
-* [Vite](https://github.com/vitejs/vite) ⭐ 84,184 | 🐛 836 | 🌐 TypeScript | 📅 2026-11-27 - Fast native-ESM powered web dev build tool for Preact, Vue or React.
+* [Storybook Preact](https://github.com/storybooks/storybook/tree/next/app/preact) ⭐ 91,777 | 🐛 1,880 | 🌐 TypeScript | 📅 2026-11-29 - Storybook for Preact is a UI development environment for your Preact components.
+* [Vite](https://github.com/vitejs/vite) ⭐ 84,202 | 🐛 837 | 🌐 TypeScript | 📅 2026-11-27 - Fast native-ESM powered web dev build tool for Preact, Vue or React.
 * [React App Rewire Preact](https://github.com/timarney/react-app-rewired) ⚠️ Archived - Use Preact with create-react-app without ejecting.
 * [nwb](https://github.com/insin/nwb) ⚠️ Archived - Quick Development with React, Inferno or Preact.
 * [Preact CLI](https://github.com/developit/preact-cli) ⭐ 4,653 | 🐛 77 | 🌐 JavaScript | 📅 2024-03-27 - Build a Preact Progressive Web App in seconds.
@@ -51,7 +51,7 @@
 * [Preact Redux SSR Example](https://github.com/csbun/preact-redux-ssr-example) ⭐ 32 | 🐛 0 | 🌐 JavaScript | 📅 2016-09-30 - Server-side Rendering with Redux Example.
 * [Preact Web Extension](https://github.com/PiyushSuthar/preact-webext) ⭐ 22 | 🐛 1 | 🌐 TypeScript | 📅 2021-08-09 - ⚡️ WebExtension Vite Starter Template with Preact.
 * [Preact Modern Startupper](https://github.com/kolodziejczakM/preact-modern-startupper) ⭐ 18 | 🐛 1 | 🌐 TypeScript | 📅 2023-07-07 - PWA boilerplate with support for TypeScript, Goober, Unistore and Plop.
-* [Extension.js Templates](https://github.com/extension-js/examples) ⭐ 13 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-28 - Preact starters for popup, new tab, content script and devtools pages, ready to run in Chrome, Edge, Firefox and Safari.
+* [Extension.js Templates](https://github.com/extension-js/examples) ⭐ 13 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-29 - Preact starters for popup, new tab, content script and devtools pages, ready to run in Chrome, Edge, Firefox and Safari.
 * [TypeScript PWA Preact Starter](https://github.com/bmitchinson/preact-typescript-pwa-starter) ⚠️ Archived - PWA Starter with TypeScript and SASS (131kb)
 * [Electron TypeScript Preact Boilerplate](https://github.com/yoctopuce-examples/electron-typescript-preact-boilerplate) ⭐ 5 | 🐛 0 | 🌐 TypeScript | 📅 2021-12-14 - Electron starter project with TypeScript and Preact support, powered by esbuild.
 * [Preact Neutralino TypeScript Starter](https://github.com/ernest-rudnicki/preact-neutralino-typescript-starter) ⚠️ Archived - Starter project for building lightweight desktop applications with Preact and neutralino.js.
@@ -66,7 +66,7 @@
 
 ### Components
 
-* [Preact Particles](https://github.com/matteobruni/tsparticles#preact) ⭐ 9,135 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-27 - Lightweight component to easily add cool particles animations to websites.
+* [Preact Particles](https://github.com/matteobruni/tsparticles#preact) ⭐ 9,139 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-29 - Lightweight component to easily add cool particles animations to websites.
 * [Preact Compat](https://github.com/preactjs/preact-compat) ⚠️ Archived - Use any React library with Preact *([full example](https://github.com/developit/preact-compat-example) ⭐ 53 | 🐛 3 | 🌐 JavaScript | 📅 2017-05-09)*.
 * [Preact Render To String](https://github.com/preactjs/preact-render-to-string) ⭐ 731 | 🐛 28 | 🌐 JavaScript | 📅 2026-11-23 - Universal rendering.
 * [Preact Material Components](https://github.com/prateekbh/preact-material-components) ⭐ 552 | 🐛 59 | 🌐 TypeScript | 📅 2020-11-28 - Preact wrapper for "Material Components for the web".
@@ -78,8 +78,8 @@
 * [Preact Photon](https://github.com/developit/preact-photon) ⭐ 184 | 🐛 1 | 🌐 JavaScript | 📅 2019-05-02 - Build beautiful desktop UI with [photon](http://photonkit.com).
 * [Preact Portal](https://github.com/developit/preact-portal) ⭐ 180 | 🐛 8 | 🌐 JavaScript | 📅 2020-07-06 - Render Preact components into (a) SPACE.
 * [Preact Cycle](https://github.com/developit/preact-cycle) ⭐ 143 | 🐛 2 | 🌐 JavaScript | 📅 2018-07-08 - Functional-reactive paradigm for Preact.
+* [Revo UI](https://github.com/revolist/revo-ui) ⭐ 140 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29 - MIT-licensed Preact UI components for reports and dashboards, including form controls, pickers, and dialogs.
 * [Preact Async Route](https://github.com/prateekbh/preact-async-route) ⭐ 139 | 🐛 19 | 🌐 JavaScript | 📅 2022-12-06 - Async route component for preact-router.
-* [Revo UI](https://github.com/revolist/revo-ui) ⭐ 136 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-28 - MIT-licensed Preact UI components for reports and dashboards, including form controls, pickers, and dialogs.
 * [Pimg](https://github.com/ooade/pimg) ⚠️ Archived - Progressive Image Component; Used for lazy loading images.
 * [Preact Helmet](https://github.com/download/preact-helmet) ⭐ 87 | 🐛 10 | 🌐 JavaScript | 📅 2019-07-31 - A document head manager for Preact.
 * [Preact Translate](https://github.com/DenysVuika/preact-translate) ⭐ 68 | 🐛 17 | 🌐 TypeScript | 📅 2026-02-17 - Minimalistic translate (i18n) library for Preact.
@@ -91,22 +91,22 @@
 * [Preact Scroll Header](https://github.com/lukeed/preact-scroll-header) ⭐ 43 | 🐛 0 | 🌐 JavaScript | 📅 2018-10-25 - A (800b gzip) header that will show/hide while scrolling for Preact.
 * [Preact Richtextarea](https://github.com/developit/preact-richtextarea) ⭐ 43 | 🐛 1 | 🌐 JavaScript | 📅 2018-01-17 - Simple HTML editor component.
 * [Preact Codemod](https://github.com/vutran/preact-codemod) ⭐ 40 | 🐛 1 | 🌐 JavaScript | 📅 2018-05-04 - Transform your React code to Preact.
-* [QRdx](https://github.com/qrdxinc/qrdx/tree/main/packages/qrdx) ⭐ 40 | 🐛 28 | 🌐 TypeScript | 📅 2026-11-28 - Styled QR code components for Preact (`qrdx/preact`) with dot and eye patterns, gradients, logos and frames, drawn as SVG without `preact/compat`.
+* [QRdx](https://github.com/qrdxinc/qrdx/tree/main/packages/qrdx) ⭐ 40 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-29 - Styled QR code components for Preact (`qrdx/preact`) with dot and eye patterns, gradients, logos and frames, drawn as SVG without `preact/compat`.
 * [Preact I18nline](https://github.com/download/preact-i18nline) ⭐ 39 | 🐛 1 | 🌐 JavaScript | 📅 2019-01-28 - Integrates the ecosystem around [i18n-js](https://github.com/everydayhero/i18n-js) ⚠️ Archived with Preact via [i18nline](https://github.com/download/i18nline) ⭐ 19 | 🐛 9 | 🌐 JavaScript | 📅 2020-05-29.
 * [Preact MUI](https://github.com/luisvinicius167/preact-mui) ⭐ 37 | 🐛 1 | 🌐 JavaScript | 📅 2017-04-08 - The MUI CSS Preact library.
 * [Preact Head](https://github.com/matthewmueller/preact-head) ⭐ 37 | 🐛 14 | 🌐 JavaScript | 📅 2023-01-04 - Standalone, declarative \<Head /> for Preact.
 * [Shallow Compare](https://github.com/tkh44/shallow-compare) ⭐ 34 | 🐛 0 | 🌐 JavaScript | 📅 2017-09-28 - Simplified `shouldComponentUpdate` helper.
 * [Preact Hyperscript](https://github.com/queckezz/preact-hyperscript) ⭐ 33 | 🐛 5 | 🌐 JavaScript | 📅 2017-01-18 - Hyperscript-like syntax for creating elements.
 * [Preact Feather Icons](https://github.com/ForsakenHarmony/preact-feather) ⭐ 33 | 🐛 11 | 🌐 TypeScript | 📅 2026-06-03 - Feather icons for Preact.
-* [Pant](https://github.com/webyom/pant) ⭐ 31 | 🐛 29 | 🌐 TypeScript | 📅 2023-01-05 - Mobile UI Components built on Preact *([docs and demos](https://webyom.github.io/pant))*. Ported from awesome Vue components of [Vant](https://github.com/youzan/vant) ⭐ 24,428 | 🐛 253 | 🌐 TypeScript | 📅 2026-11-28.
+* [Pant](https://github.com/webyom/pant) ⭐ 31 | 🐛 29 | 🌐 TypeScript | 📅 2023-01-05 - Mobile UI Components built on Preact *([docs and demos](https://webyom.github.io/pant))*. Ported from awesome Vue components of [Vant](https://github.com/youzan/vant) ⭐ 24,426 | 🐛 253 | 🌐 TypeScript | 📅 2026-11-28.
 * [Preact Component Console](https://github.com/haensl/preact-component-console) ⭐ 30 | 🐛 4 | 🌐 JavaScript | 📅 2018-07-03 - Console Emulator. Simulates typing via dynamic delays.
 * [Tailored Components](https://github.com/nesterow/tailored) ⭐ 27 | 🐛 1 | 🌐 TypeScript | 📅 2023-03-25 - Unstyled components and hooks for Preact & Deno.
 * [Preact Dock](https://github.com/TimDaub/preact-touchable-dock) ⭐ 22 | 🐛 6 | 🌐 JavaScript | 📅 2023-01-06 - Simple DnD and touch-enabled Dock for Preact apps.
-* [@zikojs/preact-console](https://github.com/zikojs/console/tree/main/packages/integrations/preact) ⭐ 22 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-15 - A console-like UI component for Preact that renders JavaScript console output directly inside your application.
+* [@zikojs/preact-console](https://github.com/zikojs/console/tree/main/packages/integrations/preact) ⭐ 22 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-29 - A console-like UI component for Preact that renders JavaScript console output directly inside your application.
 * [Preact Delegate](https://github.com/NekR/preact-delegate) ⭐ 19 | 🐛 0 | 🌐 JavaScript | 📅 2017-03-03 - Delegate DOM events.
 * [Preact Animate On Change](https://github.com/Sobesednik/preact-animate-on-change) ⭐ 17 | 🐛 0 | 🌐 JavaScript | 📅 2018-12-04 - Add CSS3 animation when properties change.
 * [Preact Socrates](https://github.com/matthewmueller/preact-socrates) ⭐ 16 | 🐛 0 | 🌐 JavaScript | 📅 2016-04-04 - Preact plugin for [Socrates](http://github.com/matthewmueller/socrates) ⭐ 573 | 🐛 8 | 🌐 JavaScript | 📅 2016-12-05.
-* [Kamod UI](https://github.com/kamod-ch/kamod-ui) ⭐ 15 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-27 - Lightweight Preact and Tailwind UI components (shadcn-style approach) *([demo](https://kamod-ch.github.io/kamod-ui/))*.
+* [Kamod UI](https://github.com/kamod-ch/kamod-ui) ⭐ 15 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-29 - Lightweight Preact and Tailwind UI components (shadcn-style approach) *([demo](https://kamod-ch.github.io/kamod-ui/))*.
 * [RevoGrid Pivot](https://github.com/revolist/pivot) ⭐ 12 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - Pivot tables and analytical reporting for the `<revo-grid>` custom element. Commercial with a 30-day trial.
 * [RevoGrid Scheduler](https://github.com/revolist/scheduler) ⭐ 12 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - Calendar and resource scheduling for the `<revo-grid>` custom element. Commercial with a 30-day trial.
 * [Preact Flyd](https://github.com/xialvjun/preact-flyd) ⭐ 11 | 🐛 2 | 🌐 JavaScript | 📅 2017-01-14 - Use [flyd](https://github.com/paldepind/flyd) ⭐ 1,565 | 🐛 55 | 🌐 JavaScript | 📅 2024-02-05 FRP streams in Preact + JSX.
@@ -129,9 +129,9 @@
 
 ### Libraries
 
-* [Jotai](https://github.com/pmndrs/jotai) ⭐ 21,366 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-27 - Primitive and flexible state management for React & Preact.
+* [Jotai](https://github.com/pmndrs/jotai) ⭐ 21,370 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-29 - Primitive and flexible state management for React & Preact.
 * [Preact-urql](https://github.com/FormidableLabs/urql/tree/master/packages/preact-urql) ⭐ 8,988 | 🐛 35 | 🌐 TypeScript | 📅 2026-11-20 - Use [urql](https://github.com/FormidableLabs/urql) ⭐ 8,988 | 🐛 35 | 🌐 TypeScript | 📅 2026-11-20 with Preact core + hooks.
-* [Nano Stores](https://github.com/nanostores/nanostores) ⭐ 7,700 | 🐛 24 | 🌐 TypeScript | 📅 2026-10-15 - A tiny (199 bytes) state manager with many atomic tree-shakable stores.
+* [Nano Stores](https://github.com/nanostores/nanostores) ⭐ 7,708 | 🐛 25 | 🌐 TypeScript | 📅 2026-10-15 - A tiny (199 bytes) state manager with many atomic tree-shakable stores.
 * [Unistore](https://github.com/developit/unistore) ⭐ 2,839 | 🐛 46 | 🌐 JavaScript | 📅 2021-06-07 - 350b / 650b state container with component actions for Preact & React.
 * [Redux Zero](https://github.com/concretesolutions/redux-zero) ⭐ 1,959 | 🐛 111 | 🌐 TypeScript | 📅 2023-01-05 - A lightweight state container based on Redux with a single store and no reducers.
 * [Modular Forms](https://github.com/fabian-hiller/modular-forms) ⭐ 1,208 | 🐛 123 | 🌐 TypeScript | 📅 2026-06-06 - Modular, type-safe and signal based form library for Preact.
@@ -141,9 +141,9 @@
 * [FPreact](https://github.com/UnwrittenFun/fpreact) ⭐ 47 | 🐛 0 | 🌐 TypeScript | 📅 2017-10-15 - Provides an alternative api for creating preact components, heavily inspired by elm.
 * [Preact In Motion](https://github.com/alloc/preact-in-motion) ⭐ 32 | 🐛 1 | 🌐 TypeScript | 📅 2026-01-23 - Light, elegant animation plugin for Preact (powered by Motion.dev and WAAPI).
 * [ClearX](https://github.com/Autodesk/clearx) ⭐ 22 | 🐛 0 | 📅 2020-03-12 - Fast & Effortless state management for React, Preact and Inferno with zero learning curve.
-* [zikofy](https://github.com/zakarialaoui10/zikofy) ⭐ 22 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-15 - Turns Preact components into Zikojs `UIElement`.
+* [zikofy](https://github.com/zakarialaoui10/zikofy) ⭐ 22 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-29 - Turns Preact components into Zikojs `UIElement`.
 * [Pretch](https://github.com/EGAMAGZ/pretch) ⭐ 15 | 🐛 0 | 🌐 TypeScript | 📅 2025-04-09 - A lightweight and flexible fetch enhancement library that works with vanilla JavaScript, React, and Preact
-* [Kamod Hooks](https://github.com/kamod-ch/kamod-hooks) ⭐ 4 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-25 - Preact hooks library ported from [ahooks](https://github.com/alibaba/hooks) ⭐ 14,987 | 🐛 175 | 🌐 TypeScript | 📅 2026-11-22.
+* [Kamod Hooks](https://github.com/kamod-ch/kamod-hooks) ⭐ 4 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-25 - Preact hooks library ported from [ahooks](https://github.com/alibaba/hooks) ⭐ 14,989 | 🐛 175 | 🌐 TypeScript | 📅 2026-11-22.
 * [ProppyJS - A tiny library for functional props composition](https://proppyjs.com)
 * [Fastro](https://fastro.deno.dev) - Fast & Modular SSR Web Framework for Deno, TypeScript, Preact & Tailwind.
 * [Formisch](https://formisch.dev/preact/guides/introduction/) - A form library for Preact with focus on performance, type safety and bundle size.
@@ -168,12 +168,12 @@
 
 ### Example Apps
 
-* [Gladys Assistant](https://gladysassistant.com/) - A privacy-first, open-source home assistant *([GitHub Project](https://github.com/GladysAssistant/Gladys) ⭐ 3,284 | 🐛 41 | 🌐 JavaScript | 📅 2026-11-28)*.
+* [Gladys Assistant](https://gladysassistant.com/) - A privacy-first, open-source home assistant *([GitHub Project](https://github.com/GladysAssistant/Gladys) ⭐ 3,284 | 🐛 41 | 🌐 JavaScript | 📅 2026-11-29)*.
 * [Web Maker](https://webmaker.app) An offline and blazing fast frontend playground built using Preact. *([Github project](https://github.com/chinchang/web-maker) ⭐ 2,707 | 🐛 122 | 🌐 JavaScript | 📅 2026-10-19)*.
 * [Intergram](https://www.intergram.xyz) A live chat widget linked to your Telegram messenger built using Preact. *([Github project](https://github.com/idoco/intergram) ⭐ 1,417 | 🐛 73 | 🌐 JavaScript | 📅 2024-03-25)*.
 * [Proxx](https://proxx.app) A game of proximity by GoogleChromeLabs using preact. *([Github project](https://github.com/GoogleChromeLabs/proxx) ⚠️ Archived)*.
 * [macOS Web](https://macos-preact.now.sh) - macOS Big Sur Desktop experience for Web, built with Preact and Vite *([Github project](https://github.com/PuruVJ/macos-preact) ⭐ 1,034 | 🐛 13 | 🌐 TypeScript | 📅 2023-03-29)*.
-* [BitMidi](https://bitmidi.com/) 🎹 Wayback machine for free MIDI files *([GitHub Project](https://github.com/feross/bitmidi.com) ⭐ 622 | 🐛 34 | 🌐 JavaScript | 📅 2026-10-27)*
+* [BitMidi](https://bitmidi.com/) 🎹 Wayback machine for free MIDI files *([GitHub Project](https://github.com/feross/bitmidi.com) ⭐ 623 | 🐛 34 | 🌐 JavaScript | 📅 2026-10-27)*
 * [Windows 11 Web](https://win11.vercel.app) - Awe-amazing Windows 11 clone for the web! ⚡ *([Github project](https://github.com/PiyushSuthar/Windows-11-Web) ⭐ 599 | 🐛 4 | 🌐 TypeScript | 📅 2023-08-21)*.
 * [Preact HN](https://github.com/kristoferbaxter/preact-hn) ⭐ 296 | 🐛 9 | 🌐 TypeScript | 📅 2018-04-16 - Demonstration of Preact used to build Hacker News as a PWA.
 * [GuriVR](https://gurivr.com) *([GitHub Project](https://github.com/opennewslabs/guri-vr) ⭐ 195 | 🐛 23 | 🌐 JavaScript | 📅 2023-01-09)*
@@ -187,7 +187,7 @@
 * [Passwords Fountain](https://passwords-fountain.com/) - modern & performant password manager interface which works everywhere *([Github project](https://github.com/kolodziejczakM/passwords-fountain) ⭐ 65 | 🐛 13 | 🌐 TypeScript | 📅 2022-12-14)*.
 * [Nectarine.rocks](http://nectarine.rocks) *([GitHub Project](https://github.com/developit/nectarine) ⭐ 64 | 🐛 4 | 🌐 JavaScript | 📅 2026-03-16)* :peach:
 * [Periodic Weather](https://use-the-platform.com/periodic-weather/) *([GitHub Project](https://github.com/vaneenige/periodic-weather/) ⭐ 57 | 🐛 3 | 🌐 JavaScript | 📅 2017-06-01)* :sunny:
-* [Journalize](https://preact-journal.herokuapp.com/) 14k offline-capable journaling PWA using preact. *([Github project](https://github.com/jpodwys/preact-journal) ⭐ 37 | 🐛 33 | 🌐 JavaScript | 📅 2026-11-28)*.
+* [Journalize](https://preact-journal.herokuapp.com/) 14k offline-capable journaling PWA using preact. *([Github project](https://github.com/jpodwys/preact-journal) ⭐ 37 | 🐛 33 | 🌐 JavaScript | 📅 2026-11-29)*.
 * [YASCC](https://carlosqsilva.github.io/YASCC/#/) Yet Another SoundCloud Client *([Github project](https://github.com/carlosqsilva/YASCC) ⭐ 34 | 🐛 19 | 🌐 JavaScript | 📅 2022-12-07)*.
 * [Rainbow Explorer](https://use-the-platform.com/rainbow-explorer/) Preact app to translate real life color to digital color *([Github project](https://github.com/vaneenige/rainbow-explorer) ⭐ 27 | 🐛 1 | 🌐 JavaScript | 📅 2017-05-19)*.
 * [Authier](https://www.authier.pm/) - Open-source password manager with Preact-powered autofill and password-generation interfaces in its browser extension *([GitHub Project](https://github.com/authier-pm/authier) ⭐ 24 | 🐛 50 | 🌐 TypeScript | 📅 2026-11-25)*.
@@ -199,9 +199,9 @@
 * [GHFresh](https://code2k.github.io/ghfresh/) Monitor GitHub repository releases – Prerendering with Preact. Built with Preact Compat, TypeScript, Material-UI and Redux Toolkit. *([GitHub Project](https://github.com/code2k/ghfresh) ⭐ 7 | 🐛 0 | 🌐 TypeScript | 📅 2020-07-24)*.
 * [Preact App in ES6 without Babel or JSX](https://vanilla-preact.surge.sh) *([GitHub Project](https://github.com/safdarjamal/vanilla-preact/) ⭐ 6 | 🐛 0 | 🌐 JavaScript | 📅 2022-10-25)*.
 * [Idea Keeper](https://miftikcz.github.io/idea-keeper-2) :brain: Highly extensible and minimalistic idea keeping app *([GitHub Project](https://github.com/MiftikCZ/idea-keeper-2) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2023-05-01)*.
-* [ligungi](https://ligungi.org) - Play Gungi, the HUNTER×HUNTER strategy board game, online: real-time games over WebSockets, a bot in a Web Worker and a framework-free board, with prerendered public pages *([GitHub Project](https://github.com/beater-studios/ligungi) ⭐ 2 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-27)*.
+* [ligungi](https://ligungi.org) - Play Gungi, the HUNTER×HUNTER strategy board game, online: real-time games over WebSockets, a bot in a Web Worker and a framework-free board, with prerendered public pages *([GitHub Project](https://github.com/beater-studios/ligungi) ⭐ 2 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-29)*.
 * [Ellaz](https://ellaz.fun/) - Free browser games for kids and grown-ups, an offline-capable PWA built on Preact (via preact/compat) and Phaser. *([GitHub project](https://github.com/Sigmafier/ellaz-games) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-14)*.
-* [Wiro AI Browser Extension](https://wiro.ai/browser-extension) - Runs AI models on images, video, audio and text from the right-click menu; its side panel is a Preact app shared by the Chromium, Firefox and Safari builds *([GitHub Project](https://github.com/wiroai/Wiro-Extension-Core) ⭐ 0 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-28)*.
+* [Wiro AI Browser Extension](https://wiro.ai/browser-extension) - Runs AI models on images, video, audio and text from the right-click menu; its side panel is a Preact app shared by the Chromium, Firefox and Safari builds *([GitHub Project](https://github.com/wiroai/Wiro-Extension-Core) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-29)*.
 * [Golazon](https://github.com/sobstel/golazon) - Football data mnmlist way.
 * [Songsterr](https://www.songsterr.com) 🎼 Using Preact X in production since 10.0 alpha
 * [Ultimate Guitar](https://www.ultimate-guitar.com) 🎸speed boosted by Preact.
@@ -213,9 +213,9 @@
 
 ### Related Libraries
 
-* [React](https://github.com/facebook/react) ⭐ 252,837 | 🐛 1,619 | 🌐 JavaScript | 📅 2026-11-26 - A declarative, efficient, and flexible JavaScript library for building user interfaces.
+* [React](https://github.com/facebook/react) ⭐ 252,938 | 🐛 1,648 | 🌐 JavaScript | 📅 2026-11-26 - A declarative, efficient, and flexible JavaScript library for building user interfaces.
 * [Inferno](https://github.com/infernojs/inferno) ⭐ 16,457 | 🐛 36 | 🌐 JavaScript | 📅 2026-11-27 - An extremely fast, React-like JavaScript library for building modern user interfaces.
-* [Rax](https://github.com/alibaba/rax) ⭐ 8,010 | 🐛 80 | 🌐 JavaScript | 📅 2023-03-27 - A universal React-compatible render engine.
+* [Rax](https://github.com/alibaba/rax) ⭐ 8,011 | 🐛 80 | 🌐 JavaScript | 📅 2023-03-27 - A universal React-compatible render engine.
 * [Zikojs](https://github.com/zakarialaoui10/zikojs) ⭐ 136 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-26 - A composable hyperscript-based UI library with bidirectional interoperability with Preact components.
 
 ### Tips
@@ -237,4 +237,4 @@ Make sure you follow the [guidelines](/contributing.md). Thank you!
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
